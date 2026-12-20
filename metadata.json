@@ -1,0 +1,6 @@
+{
+  "name": "TakaFlow",
+  "description": "100% offline personal finance, expense tracker, analytics, and lend & borrow ledger with JSON and CSV backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

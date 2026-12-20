@@ -1,0 +1,124 @@
+<resources>
+    <string name="app_name">টাকার হিসাব</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_loans">Loans</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="expenses">Expenses</string>
+    <string name="income">Income</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="undo">Undo</string>
+    <string name="confirm">Confirm</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="pick_date">Pick Date</string>
+    <string name="previous_period">Previous period</string>
+    <string name="next_period">Next period</string>
+    <string name="back">Back</string>
+
+    <!-- Home -->
+    <string name="remaining_balance">Remaining Balance</string>
+    <string name="add_expense">Add Expense</string>
+    <string name="add_income">Add Income</string>
+    <string name="edit_expense">Edit Expense</string>
+    <string name="edit_income">Edit Income</string>
+    <string name="spent_of_income">%1$d%% of monthly income spent</string>
+    <string name="no_income_logged">No income logged this month</string>
+    <string name="empty_expenses_title">No expenses this month</string>
+    <string name="empty_expenses_subtitle">Tap + Add Expense to record your first spending entry.</string>
+    <string name="empty_income_title">No income this month</string>
+    <string name="empty_income_subtitle">Tap + Add Income to log salary, freelance, or other earnings.</string>
+    <string name="transaction_deleted">Transaction deleted</string>
+    <string name="note_hint_expense">What was this for?</string>
+    <string name="note_hint_income">Source of income</string>
+    <string name="category_label">Category</string>
+    <string name="new_category_chip">+ New</string>
+    <string name="amount_label">Amount</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Analytics</string>
+    <string name="timeframe_weekly">Weekly</string>
+    <string name="timeframe_monthly">Monthly</string>
+    <string name="timeframe_annual">Annual</string>
+    <string name="timeframe_custom">Custom</string>
+    <string name="net_savings">Net Savings</string>
+    <string name="savings_rate">Savings Rate</string>
+    <string name="category_breakdown">Category Breakdown</string>
+    <string name="total_label">Total</string>
+    <string name="no_stats_title">Nothing to chart yet</string>
+    <string name="no_stats_subtitle">Log transactions in this period to see your spending breakdown.</string>
+
+    <!-- Loans -->
+    <string name="loans_title">Lend &amp; Borrow</string>
+    <string name="you_will_get">You\'ll Get</string>
+    <string name="you_will_give">You\'ll Give</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_to_get">To Get</string>
+    <string name="filter_to_give">To Give</string>
+    <string name="filter_settled">Settled</string>
+    <string name="add_loan_entry">Add Entry</string>
+    <string name="i_lent_label">I Lent (You\'ll Get)</string>
+    <string name="i_borrowed_label">I Borrowed (You\'ll Give)</string>
+    <string name="person_name_label">Person\'s Name</string>
+    <string name="person_name_hint">Select below or type a new name</string>
+    <string name="due_date_optional">Due Date (Optional)</string>
+    <string name="clear_due_date">Clear</string>
+    <string name="record_repayment">Record Repayment</string>
+    <string name="mark_settled">Mark Settled</string>
+    <string name="settled_label">Settled</string>
+    <string name="empty_loans_title">No loan records here</string>
+    <string name="empty_loans_subtitle">Track money you lend or borrow with friends and family.</string>
+    <string name="settle_confirm_title">Mark as Settled?</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="manage_categories">Manage Categories</string>
+    <string name="manage_categories_subtitle">Edit, reorder, or create custom icons &amp; colors</string>
+    <string name="appearance_section">Appearance &amp; Preferences</string>
+    <string name="theme_label">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="accent_color_label">Accent Color</string>
+    <string name="currency_label">Currency Symbol</string>
+    <string name="backup_section">Local Backup &amp; Export</string>
+    <string name="backup_section_subtitle">100% offline. Human-readable files ready for PC, Excel, or AI analysis.</string>
+    <string name="export_json">Export Full Backup (.json)</string>
+    <string name="export_json_subtitle">All categories, transactions &amp; loans in clean JSON</string>
+    <string name="restore_json">Restore from Backup (.json)</string>
+    <string name="restore_json_subtitle">Import and validate a previously exported backup</string>
+    <string name="export_csv">Export Spreadsheet (.csv)</string>
+    <string name="export_csv_subtitle">Open directly in Excel or Google Sheets</string>
+    <string name="add_category">Add Category</string>
+    <string name="edit_category">Edit Category</string>
+    <string name="category_name_label">Category Name</string>
+    <string name="icon_or_emoji_label">Icon or Emoji</string>
+    <string name="color_swatch_label">Color</string>
+    <string name="custom_color_label">Custom Color</string>
+    <string name="custom_color_dialog_title">Custom Accent Color</string>
+    <string name="custom_color_hex_label">6-Digit HEX Code</string>
+    <string name="custom_color_hex_error">Enter a valid 6-digit HEX code (e.g., #00D4AA)</string>
+    <string name="apply">Apply</string>
+    <string name="about_section">About</string>
+    <string name="app_version_label">v1.0.0</string>
+    <string name="developed_by_badge">Developed by Munna Ahmed</string>
+    <string name="offline_tagline">Offline-First • Cloud Synced</string>
+    <string name="cloud_offline_tagline">Works offline • Syncs securely to Cloud Firestore</string>
+    <string name="auth_subtitle">Sign in with your username to sync across devices</string>
+    <string name="auth_login">Login</string>
+    <string name="auth_create_account">Create Account</string>
+    <string name="auth_username_label">Username</string>
+    <string name="auth_username_hint">3–20 chars: lowercase letters, numbers, underscores</string>
+    <string name="auth_password_label">Password</string>
+    <string name="account_section">Account</string>
+    <string name="signed_in_as">Signed in as</string>
+    <string name="cloud_sync_active">Cloud Sync Active</string>
+    <string name="sign_out">Sign Out</string>
+</resources>
